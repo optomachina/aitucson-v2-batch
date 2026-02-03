@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITucson — Results-Driven Technology Partner</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #1e40af;
+            --primary-dark: #1e3a8a;
+            --accent: #f59e0b;
+            --bg: #ffffff;
+            --text: #1f2937;
+            --text-light: #6b7280;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .header {
+            background: var(--primary);
+            color: white;
+            padding: 1rem 5%;
+        }
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            margin-left: 2rem;
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 5rem 5%;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--text);
+            padding: 1rem 2.5rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .section {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .stats {
+            background: #f3f4f6;
+            padding: 4rem 5%;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .stat-label {
+            color: var(--text-light);
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .feature {
+            padding: 1.5rem;
+        }
+        .feature h3 {
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+        }
+        .testimonial {
+            background: #f3f4f6;
+            padding: 4rem 5%;
+        }
+        .testimonial-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .testimonial blockquote {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .pricing-card {
+            border: 2px solid #e5e7eb;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            text-align: center;
+        }
+        .pricing-card.featured {
+            border-color: var(--primary);
+            background: #eff6ff;
+        }
+        .pricing-name {
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .pricing-price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+        .btn-outline {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        .footer {
+            background: var(--text);
+            color: white;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .pricing-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">AITucson</div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Technology That Drives Business Results</h1>
+        <p>Strategic IT leadership and automation for Tucson businesses. We don't just implement tech—we deliver measurable outcomes.</p>
+        <a href="#pricing" class="cta-button">See Our Impact</a>
+    </section>
+
+    <section class="stats">
+        <div class="stats-grid">
+            <div>
+                <div class="stat-value">$2.4M</div>
+                <div class="stat-label">Client Revenue Generated</div>
+            </div>
+            <div>
+                <div class="stat-value">40%</div>
+                <div class="stat-label">Average Efficiency Gain</div>
+            </div>
+            <div>
+                <div class="stat-value">15+</div>
+                <div class="stat-label">Tucson Businesses Served</div>
+            </div>
+            <div>
+                <div class="stat-value">24/7</div>
+                <div class="stat-label">AI Availability</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <h2 class="section-title">How We Deliver Results</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>Assessment</h3>
+                <p>We audit your current systems, identify bottlenecks, and quantify opportunities.</p>
+            </div>
+            <div class="feature">
+                <h3>Strategy</h3>
+                <p>Custom technology roadmap aligned with your business objectives and budget.</p>
+            </div>
+            <div class="feature">
+                <h3>Implementation</h3>
+                <p>AI agents, automations, and integrations built and deployed with minimal disruption.</p>
+            </div>
+            <div class="feature">
+                <h3>Optimization</h3>
+                <p>Continuous monitoring and improvement to maximize ROI.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial">
+        <div class="testimonial-content">
+            <blockquote>"AITucson didn't just install software—they transformed how we operate. Our lead response time dropped from hours to minutes, and we've seen a 35% increase in conversions."</blockquote>
+            <p><strong>Joel Martinez</strong>, Owner, Tucson Painting Pros</p>
+        </div>
+    </section>
+
+    <section class="section" id="pricing">
+        <h2 class="section-title">Transparent Pricing</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-name">Starter</div>
+                <div class="pricing-price">$750/mo</div>
+                <p style="color: var(--text-light); margin: 1rem 0;">Perfect for solopreneurs</p>
+                <a href="#contact" class="btn btn-outline">Get Started</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="pricing-name">Growth</div>
+                <div class="pricing-price">$1,500/mo</div>
+                <p style="color: var(--text-light); margin: 1rem 0;">For scaling businesses</p>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-name">Enterprise</div>
+                <div class="pricing-price">$3,000/mo</div>
+                <p style="color: var(--text-light); margin: 1rem 0;">Comprehensive coverage</p>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p><strong>AITucson</strong></p>
+        <p>Results-driven technology partnerships</p>
+        <p style="margin-top: 0.5rem; opacity: 0.8;">Tucson, AZ • blaine@aitucson.com</p>
+    </footer>
+</body>
+</html>

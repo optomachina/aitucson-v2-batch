@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITucson — Smart Systems for Tucson Business</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --sage: #87a878;
+            --sage-dark: #6b8a5e;
+            --cream: #f5f5dc;
+            --charcoal: #36454f;
+            --text: #2c3e50;
+        }
+        body {
+            font-family: Georgia, serif;
+            background: var(--cream);
+            color: var(--text);
+            line-height: 1.8;
+        }
+        .header {
+            background: var(--charcoal);
+            color: white;
+            padding: 1.5rem 5%;
+        }
+        .header-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            font-family: Georgia, serif;
+        }
+        .nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9375rem;
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
+            color: white;
+            padding: 5rem 5%;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            font-family: Georgia, serif;
+        }
+        .hero p {
+            font-size: 1.125rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: var(--sage-dark);
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 2px;
+        }
+        .section {
+            padding: 4rem 5%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--charcoal);
+        }
+        .story {
+            background: white;
+            padding: 3rem;
+            margin: 2rem 0;
+            border-left: 4px solid var(--sage);
+        }
+        .story h3 {
+            font-family: Georgia, serif;
+            color: var(--sage-dark);
+            margin-bottom: 1rem;
+        }
+        .services-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+        .service-item {
+            display: flex;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: white;
+            border-bottom: 2px solid var(--sage);
+        }
+        .service-num {
+            font-size: 1.5rem;
+            color: var(--sage);
+            font-weight: 700;
+        }
+        .pricing-simple {
+            text-align: center;
+            padding: 4rem 5%;
+            background: var(--charcoal);
+            color: white;
+        }
+        .price-tag {
+            font-size: 3rem;
+            color: var(--sage);
+            margin: 1rem 0;
+        }
+        .footer {
+            padding: 3rem 5%;
+            text-align: center;
+            color: var(--text);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">AITucson</div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Thoughtful Technology for Tucson Businesses</h1>
+        <p>No jargon. No upsells. Just smart systems that work for your business, built by someone who understands that technology should serve people—not the other way around.</p>
+        <a href="#pricing" class="cta-button">Explore Services</a>
+    </section>
+
+    <section class="section" id="about">
+        <h2 class="section-title">Our Approach</h2>
+        <div class="story">
+            <h3>Start with Listening</h3>
+            <p>Every business is different. Before we write a line of code or configure a single automation, we sit down with you to understand how you actually work—what's frustrating, what's time-consuming, and what would make the biggest difference to your day-to-day.</p>
+        </div>
+        <div class="story">
+            <h3>Build with Purpose</h3>
+            <p>We don't believe in technology for technology's sake. Every system we build solves a specific problem: answering calls when you're busy, following up with leads so nothing falls through the cracks, or connecting your tools so you're not entering the same data three times.</p>
+        </div>
+        <div class="story">
+            <h3>Support That Lasts</h3>
+            <p>Our relationship doesn't end at launch. We stick around to make sure everything works, train your team, and continuously improve based on what's actually happening in your business.</p>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <h2 class="section-title">What We Do</h2>
+        <div class="services-list">
+            <div class="service-item">
+                <div class="service-num">01</div>
+                <div>
+                    <h3>AI Phone Assistance</h3>
+                    <p>Never miss another call. Our AI agents answer, qualify leads, and book appointments—freeing you to focus on the work that matters.</p>
+                </div>
+            </div>
+            <div class="service-item">
+                <div class="service-num">02</div>
+                <div>
+                    <h3>Smart Follow-Ups</h3>
+                    <p>Automated sequences that nurture leads from first contact to signed contract, without you having to remember to send a single email.</p>
+                </div>
+            </div>
+            <div class="service-item">
+                <div class="service-num">03</div>
+                <div>
+                    <h3>Connected Systems</h3>
+                    <p>Your CRM, calendar, email, and project tools—all talking to each other. No more double entry, no more lost information.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-simple" id="pricing">
+        <h2>Simple, Honest Pricing</h2>
+        <div class="price-tag">$1,000/month</div>
+        <p style="max-width: 500px; margin: 0 auto 2rem; opacity: 0.9;">Most small businesses find this tier fits their needs perfectly. Includes unlimited automations, AI agents, and ongoing support.</p>
+        <p style="opacity: 0.7; font-size: 0.9375rem;">Starter plans from $500 • Enterprise solutions available</p>
+        <a href="#contact" style="display: inline-block; margin-top: 2rem; background: var(--sage); color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 2px;">Schedule a Conversation</a>
+    </section>
+
+    <footer class="footer">
+        <p style="font-family: Georgia, serif; font-size: 1.25rem;"><strong>AITucson</strong></p>
+        <p>Technology built with care for Tucson businesses</p>
+        <p style="margin-top: 1rem;">📍 Tucson, Arizona • 📧 blaine@aitucson.com</p>
+    </footer>
+</body>
+</html>

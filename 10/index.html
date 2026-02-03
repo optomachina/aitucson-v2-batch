@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITucson — Your Technology Department</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --navy: #1a365d;
+            --navy-light: #2c5282;
+            --gold: #d69e2e;
+            --cream: #fefcbf;
+            --text: #1a202c;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #fff;
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .header {
+            background: var(--navy);
+            color: white;
+            padding: 1rem 5%;
+        }
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            margin-left: 2rem;
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: white;
+            padding: 5rem 5%;
+        }
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 0.25rem;
+        }
+        .section {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+        .comparison-box {
+            padding: 2rem;
+            border: 2px solid #e2e8f0;
+        }
+        .comparison-box h3 {
+            color: var(--navy);
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+        .comparison-box ul {
+            list-style: none;
+        }
+        .comparison-box li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .service-card {
+            padding: 2rem;
+            border: 1px solid #e2e8f0;
+            border-top: 4px solid var(--gold);
+        }
+        .service-card h3 {
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .pricing-card {
+            border: 2px solid #e2e8f0;
+            padding: 2rem;
+            text-align: center;
+        }
+        .pricing-card.featured {
+            border-color: var(--gold);
+            background: #fffbeb;
+        }
+        .pricing-name {
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1rem;
+        }
+        .pricing-price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--navy);
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 0.75rem;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            text-align: center;
+            border-radius: 0.25rem;
+        }
+        .btn-primary {
+            background: var(--navy);
+            color: white;
+        }
+        .btn-outline {
+            border: 2px solid var(--navy);
+            color: var(--navy);
+        }
+        .footer {
+            background: var(--navy);
+            color: white;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            .comparison { grid-template-columns: 1fr; }
+            .pricing-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">AITucson</div>
+            <nav class="nav">
+                <a href="#about">Why Us</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Outsourced Technology Leadership for Growing Businesses</h1>
+            <p>Get the expertise of a full technology department without the overhead. Strategic guidance, implementation, and ongoing management—tailored for Tucson businesses.</p>
+            <a href="#pricing" class="cta-button">Explore Engagement Options</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <h2 class="section-title">The Smart Alternative</h2>
+        <div class="comparison">
+            <div class="comparison-box">
+                <h3>🏢 Full-Time CTO</h3>
+                <ul>
+                    <li>$180,000+ annual salary</li>
+                    <li>Benefits & equity</li>
+                    <li>3+ month hiring process</li>
+                    <li>Management overhead</li>
+                    <li>Long-term commitment</li>
+                </ul>
+            </div>
+            <div class="comparison-box" style="background: #f0fff4;">
+                <h3>✓ AITucson Partnership</h3>
+                <ul>
+                    <li>$1,000-$2,500/month</li>
+                    <li>No benefits or overhead</li>
+                    <li>Start immediately</li>
+                    <li>Self-managing</li>
+                    <li>Flexible terms</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <h2 class="section-title">Complete Technology Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Strategic Planning</h3>
+                <p>Technology roadmap aligned with business goals. Tool selection, architecture decisions, and budgeting.</p>
+            </div>
+            <div class="service-card">
+                <h3>AI & Automation</h3>
+                <p>Custom AI agents, workflow automation, and system integrations that save time and capture revenue.</p>
+            </div>
+            <div class="service-card">
+                <h3>Implementation</h3>
+                <p>Hands-on setup, configuration, and deployment. We do the work—you see the results.</p>
+            </div>
+            <div class="service-card">
+                <h3>Ongoing Support</h3>
+                <p>Continuous monitoring, optimization, and troubleshooting. Your systems stay healthy.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="pricing">
+        <h2 class="section-title">Engagement Options</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-name">Advisory</div>
+                <div class="pricing-price">$750/mo</div>
+                <p style="color: #666; margin: 1rem 0;">Strategic guidance</p>
+                <ul style="list-style: none; text-align: left; font-size: 0.9375rem;">
+                    <li style="padding: 0.5rem 0;">• Monthly strategy sessions</li>
+                    <li style="padding: 0.5rem 0;">• Technology roadmap</li>
+                    <li style="padding: 0.5rem 0;">• Email consultation</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="pricing-name">Implementation</div>
+                <div class="pricing-price">$1,500/mo</div>
+                <p style="color: #666; margin: 1rem 0;">Most popular</p>
+                <ul style="list-style: none; text-align: left; font-size: 0.9375rem;">
+                    <li style="padding: 0.5rem 0;">• Everything in Advisory</li>
+                    <li style="padding: 0.5rem 0;">• Hands-on implementation</li>
+                    <li style="padding: 0.5rem 0;">• AI & automation builds</li>
+                    <li style="padding: 0.5rem 0;">• Weekly check-ins</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-name">Enterprise</div>
+                <div class="pricing-price">$2,500/mo</div>
+                <p style="color: #666; margin: 1rem 0;">Comprehensive</p>
+                <ul style="list-style: none; text-align: left; font-size: 0.9375rem;">
+                    <li style="padding: 0.5rem 0;">• Everything above</li>
+                    <li style="padding: 0.5rem 0;">• On-site presence</li>
+                    <li style="padding: 0.5rem 0;">• Priority support</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p><strong>AITucson</strong></p>
+        <p>Your outsourced technology department</p>
+        <p style="margin-top: 0.5rem;">Tucson, AZ • blaine@aitucson.com</p>
+    </footer>
+</body>
+</html>
